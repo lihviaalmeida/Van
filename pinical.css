@@ -1,0 +1,108 @@
+body{
+      background:#a1567b;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+      gap:80px;
+      padding:40px;
+      flex-wrap:wrap;
+    }
+
+    .tela{
+      width:370px;
+      min-height:800px;
+      background:#efefef;
+      padding:40px 30px;
+      text-align:center;
+    }
+
+    h1{
+      color:#83005c;
+      font-size:48px;
+      margin-bottom:70px;
+      text-shadow:2px 2px 0 #00000033;
+    }
+
+    h2{
+      color:#750349;
+      font-size:48px;
+      margin-bottom:15px;
+      text-shadow:2px 2px 0 #00000033;
+    }
+
+    .titulo{
+    margin-top:40px;
+      color:#771657;
+      font-size:22px;
+      font-weight:bold;
+      margin-bottom:18px;
+      text-shadow:1px 1px 0 #00000033;
+    }
+
+    .texto{
+      font-size:20px;
+      font-weight:bold;
+      margin-bottom:60px;
+    }
+
+    .imagem-van{
+      width:100px;
+      margin:auto;
+      display:flex;
+      justify-content:flex-start;
+      align-items: flex-start;
+    }
+
+    .pix{
+      margin-top:40px;
+    }
+
+    .pix-numero{
+      font-size:20px;
+      margin-top:25px;
+    }
+
+
+    .notificacao{
+      margin-top:-30px;
+      margin-bottom:60px;
+    }                                                                        
+
+
+    .dias{
+      margin-top:40px;
+    }
+
+    .dias h2{
+      color:#bd005e;
+      font-size:22px;
+      margin-bottom:50px;
+      text-shadow:1px 1px 0 #00000033;
+    }
+
+    .semana{
+      display:flex;
+      justify-content:space-between;
+      margin-bottom:70px;
+    }
+
+    .dia{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:10px;
+      font-size:18px;
+    }
+
+        .bolinha{
+      width:15px;
+      height:15px;
+      background:#000;
+      border-radius:50%;
+    }
+
+    .horarios{
+      font-size:18px;
+      line-height:2;
+      margin-top:5px;
+    }

@@ -1,0 +1,70 @@
+  body{
+      background:#cc74a0;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+      gap:80px;
+      padding:40px;
+      flex-wrap:wrap;
+    }
+
+    .tela{
+      width:370px;
+      min-height:800px;
+      background:#efefef;
+      padding:40px 30px;
+      text-align:center;
+    }
+
+    h1{
+      color:#550f43;
+      font-size:48px;
+      margin-bottom:70px;
+      text-shadow:2px 2px 0 #00000033;
+    }
+
+    .titulo{
+    margin-top:40px;
+      color:#810150;
+      font-size:22px;
+      font-weight:bold;
+      margin-bottom:18px;
+      text-shadow:1px 1px 0 #00000033;
+    }
+
+    .texto{
+      font-size:20px;
+      font-weight:bold;
+      margin-bottom:60px;
+    }
+
+
+input{
+      width:100%;
+      padding:10px;
+      font-size:18px;
+      border:2px solid #63011a;
+      border-radius:5px;
+    }
+
+    .botao{
+      width:100%;
+      padding:10px;
+      font-size:18px;
+      background:#e25fb0;
+      color:#fff;
+      border:none;
+      margin-top: 20px;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    a{
+        text-decoration:none;
+        color:#79024b;
+        font-weight:bold;
+        font-size:18px;
+        margin-top:20px;
+        margin-bottom:20px;
+        padding:10px;
+    }
